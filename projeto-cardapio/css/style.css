@@ -1,0 +1,86 @@
+:root {
+--vinho: #511111;
+--verde: #165910;
+--amarelo: #F2D750;
+--marrom: #A36927;
+--marrom-claro: #D9B88A;
+--marrom-letra: #73451D;
+--creme:#F2E6A7;
+}
+
+/* ===== HEADER BASE ===== */
+header.banner {
+  width: 100%;
+  height: 600px; /* altura padrão em desktops grandes */
+  background-image: url("../imagens/img-principal1.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== TABLET (768px a 1439px) ===== */
+@media (max-width: 1439px) {
+  header.banner {
+    height: 450px; /* altura menor para tablets */
+  }
+}
+
+/* ===== MOBILE (< 768px) ===== */
+@media (max-width: 768px) {
+  header.banner {
+    height: 300px; /* altura menor para celulares */
+  }
+}
+
+.navbar {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 20;
+}
+
+.custom-nav {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: auto;
+  padding: 5px 20px;
+  border-radius: 10px;
+  z-index: 30;
+}
+
+.menu-overlay {
+  position: absolute;
+  top: 70px; 
+  left: 17%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.85);
+  padding: 15px 25px;
+  border-radius: 10px;
+  z-index: 25;
+  width: auto;
+}
+
+.menu-overlay .nav-link {
+  color: white !important;
+  text-align: center;
+}
+
+.nav-link {
+  color: var(--amarelo) !important;
+}
+
+.banner-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+}
